@@ -1,0 +1,4 @@
+IPS.txt
+.env
+*.csv
+__pycache__/
